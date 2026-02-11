@@ -1,0 +1,8 @@
+results/
+test/
+templates/
+__pycache__/
+archive/
+*.sh
+*.log
+*.out
